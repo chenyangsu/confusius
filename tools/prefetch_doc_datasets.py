@@ -77,8 +77,7 @@ def _prefetch_nunez_elizalde() -> None:
     )
 
     # docs/examples/06_connectivity/01_atlas_correlation_matrix.py,
-    # docs/examples/06_connectivity/02_atlas_seed_map.py,
-    # docs/examples/05_atlases_and_templates/01_saving_resampled_atlas.py
+    # docs/examples/06_connectivity/02_atlas_seed_map.py.
     fetch_nunez_elizalde_2022(
         print_citation=False,
         subjects="CR022",
@@ -101,11 +100,10 @@ def _prefetch_landemard() -> None:
 
 def _prefetch_pepe_mariani_template() -> None:
     # docs/examples/06_connectivity/01_atlas_correlation_matrix.py,
-    # docs/examples/06_connectivity/02_atlas_seed_map.py,
-    # docs/examples/05_atlases_and_templates/01_saving_resampled_atlas.py
+    # docs/examples/06_connectivity/02_atlas_seed_map.py.
     fetch_template_pepe_mariani_2026(print_citation=False)
 
-    # docs/examples/03_multipose/01_load_multipose_recordings.py
+    # docs/examples/03_multipose/01_load_multipose_recordings.py.
     fetch_pepe_mariani_2026(
         print_citation=False,
         datasets="rawdata",
@@ -118,8 +116,7 @@ def _prefetch_pepe_mariani_template() -> None:
 
 def _prefetch_allen_atlas() -> None:
     # docs/examples/06_connectivity/01_atlas_correlation_matrix.py,
-    # docs/examples/06_connectivity/02_atlas_seed_map.py,
-    # docs/examples/05_atlases_and_templates/01_saving_resampled_atlas.py
+    # docs/examples/06_connectivity/02_atlas_seed_map.py.
     fetch_brainglobe_atlas("allen_mouse_100um")
 
 
@@ -153,7 +150,7 @@ def _prefetch_cybis_pereira() -> None:
         acqs="slice32",
     )
 
-    # docs/examples/04_registration/02_volumewise_motion_correction.py
+    # docs/examples/04_registration/02_volumewise_motion_correction.py.
     fetch_cybis_pereira_2026(
         print_citation=False,
         datasets="rawdata",
@@ -163,8 +160,8 @@ def _prefetch_cybis_pereira() -> None:
         acqs="slice32",
     )
 
-    # docs/examples/08_decoding/01_searchlight_speed.py
-    # docs/examples/07_glm/02_first_level_continuous.py
+    # docs/examples/08_decoding/01_searchlight_speed.py,
+    # docs/examples/07_glm/02_first_level_continuous.py.
     fetch_cybis_pereira_2026(
         print_citation=False,
         datasets="rawdata",
@@ -173,9 +170,17 @@ def _prefetch_cybis_pereira() -> None:
         acqs="slice32",
     )
 
+    # docs/examples/02_interoperability/01_nilearn.py.
+    fetch_cybis_pereira_2026(
+        print_citation=False,
+        datasets="glm-speed",
+        subjects="rat75",
+        acqs="slice32",
+    )
+
 
 def _prefetch_khallaf() -> None:
-    # docs/examples/07_glm/01_first_level.py
+    # docs/examples/07_glm/01_first_level.py.
     fetch_khallaf_2026(
         print_citation=False,
         datasets="rawdata",
